@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conti &amp; Moretti — Luxusní italská křesla</title>
+<meta name="description" content="Conti &amp; Moretti — E-shop a digitální showroom s luxusními italskými křesly. Ručně zpracovaná plnolící kůže, vlna buklé, ořech Canaletto a individuální konfigurace čalounění.">
+<meta property="og:title" content="Conti &amp; Moretti — Luxusní italská křesla">
+<meta property="og:description" content="Conti &amp; Moretti — E-shop a digitální showroom s luxusními italskými křesly. Ručně zpracovaná plnolící kůže, vlna buklé, ořech Canaletto a individuální konfigurace čalounění.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Přejít na obsah</a>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-left">
+    <button class="hdr-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="hdr-menu-t">Menu</span>
+    </button>
+    <a class="wordmark" href="#home" aria-label="Conti &amp; Moretti, domů"><strong>CONTI</strong><i>&amp;</i><span>MORETTI</span></a>
+  </div>
+
+  <nav class="hdr-nav" aria-label="Hlavní navigace">
+    <a href="#kolekce" data-nav="kolekce">Kolekce</a>
+    <a href="#atelier" data-nav="atelier">Ateliér</a>
+    <a href="#magazin" data-nav="magazin">Magazín</a>
+    <a href="#kontakt" data-nav="kontakt">Kontakt</a>
+  </nav>
+
+  <div class="hdr-right">
+    <button class="hdr-cart" id="cartBtn" type="button" aria-haspopup="dialog" aria-controls="cartDrawer">
+      <span>Košík</span>
+      <span class="cart-cnt num" id="cartCnt">(0)</span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-nav" aria-label="Mobilní navigace">
+    <a href="#home" data-nav="home"><span class="menu-n">01</span><span class="menu-l">Domů</span></a>
+    <a href="#kolekce" data-nav="kolekce"><span class="menu-n">02</span><span class="menu-l">Kolekce</span></a>
+    <a href="#atelier" data-nav="atelier"><span class="menu-n">03</span><span class="menu-l">Ateliér</span></a>
+    <a href="#magazin" data-nav="magazin"><span class="menu-n">04</span><span class="menu-l">Magazín</span></a>
+    <a href="#kontakt" data-nav="kontakt"><span class="menu-n">05</span><span class="menu-l">Kontakt</span></a>
+  </nav>
+  <div class="menu-foot">
+    <span>Praha — Pařížská 14</span>
+    <span>Milán — Via Solferino 18</span>
+  </div>
+</div>
+
+<main id="view" tabindex="-1"></main>
+
+<!-- Slide-over Shopping Bag Drawer -->
+<div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 class="drawer-title" id="cartTitle">Nákupní košík</h2>
+    <button class="drawer-close" id="cartClose" type="button" aria-label="Zavřít košík">Zavřít</button>
+  </div>
+  <div class="drawer-shipping" id="cartShipping"></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- Subtle Toast Feedback -->
+<div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+<!-- Sticky Mobile Buy Bar (PDP only) -->
+<div class="mobile-buy" id="mobileBuy" aria-hidden="true"></div>
+
+<script src="data.js"></script>
+<script src="plates.js"></script>
+<script src="media_override.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
